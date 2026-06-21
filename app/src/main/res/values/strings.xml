@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Just Weather</string>
+    <string name="attribution_by">by ErisElizabeth</string>
+    <string name="attribution_website">eriselizabeth.com</string>
+    <string name="search_hint">ZIP code or city and state</string>
+    <string name="search_label">Change location</string>
+    <string name="search_button">Show weather</string>
+    <string name="today_by_hour">Today by Hour</string>
+    <string name="extended_forecast">Extended Forecast</string>
+    <string name="five_day_forecast">5-Day Forecast</string>
+    <string name="loading_weather">Getting the weather…</string>
+    <string name="no_location_title">What is the weather?</string>
+    <string name="no_location_body">Enter a ZIP code or a city and state above.</string>
+    <string name="try_again">Try again</string>
+    <string name="last_updated">Last updated %1$s</string>
+    <string name="saved_forecast">Showing the most recent saved forecast because the weather service could not be reached.</string>
+    <string name="data_source">Weather data from Open-Meteo</string>
+    <string name="search_accessibility">Enter a ZIP code, or city and state, then choose Show weather.</string>
+</resources>

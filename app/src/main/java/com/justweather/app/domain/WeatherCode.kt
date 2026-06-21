@@ -1,0 +1,26 @@
+package com.justweather.app.domain
+
+fun weatherCondition(code: Int): String = when (code) {
+    0 -> "Clear sky"
+    1 -> "Mostly clear"
+    2 -> "Partly cloudy"
+    3 -> "Cloudy"
+    45, 48 -> "Foggy"
+    51, 53, 55 -> "Light drizzle"
+    56, 57 -> "Freezing drizzle"
+    61 -> "Light rain"
+    63 -> "Rain"
+    65 -> "Heavy rain"
+    66, 67 -> "Freezing rain"
+    71 -> "Light snow"
+    73 -> "Snow"
+    75 -> "Heavy snow"
+    77 -> "Snow grains"
+    80, 81 -> "Rain showers"
+    82 -> "Heavy rain showers"
+    85 -> "Snow showers"
+    86 -> "Heavy snow showers"
+    95 -> "Thunderstorms"
+    96, 99 -> "Thunderstorms with hail"
+    else -> "Weather unavailable"
+}
